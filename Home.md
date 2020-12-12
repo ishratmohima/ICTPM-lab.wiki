@@ -1,4 +1,4 @@
-[SRS link for Hospital management System](https://drive.google.com/file/d/1e9dTmH_85Z2yhimtV2zEBJak4zz4XY-m/view?usp=sharing)
+[SRS for Hospital management System](https://www.overleaf.com/project/5fc8f58ef7502273a78fe581)
 
 [Trello board](https://trello.com/b/zc0a16ba/hospital-management-system)
 
